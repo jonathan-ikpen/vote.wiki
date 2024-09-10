@@ -5,10 +5,10 @@
 # Contestants
 	
 ## Endpoint:
-`- GET: /contestants`
-`- POST: /contestants`
-`- PUT: /contestants/{contestant_id}`
-`- DELETE: /contestants/{contestant_id}`
+`- GET: /contestants
+ - POST: /contestants
+ - PUT: /contestants/{contestant_id}
+ - DELETE: /contestants/{contestant_id}`
 
 ## Fields:
 		
