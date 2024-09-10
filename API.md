@@ -2,25 +2,90 @@
     register
     user
 
-# Voters
-`URL:  /voters`
+# Register
+`URL:  /register`
 
 ## Endpoint
-    - GET: /voters
-    - POST: /voters
-    - PUT: /voters/{voter_id}
-    - DELETE: /voters/{voter_id}
+    - POST: /register
 
 ## Fields
 
-     firstname: string
-     lastname: string
-     matricnum: string
-     phone: number
-     dob: Date
-     gender: string
-     email: string
-     department: string
+     firstname: string  (Required)
+     lastname: string  (Required)
+     matricnum: string  (Required)
+     phone: number (Required)
+     dob: Date (Required)
+     gender: string (Required)
+     email: string  (Required)
+     department: string (Required)
+
+
+# Login
+`URL: /login`
+
+## Endpoint
+    - POST: /login
+
+## Request Fields
+   
+    voterId: string (Required)
+
+## Example Response
+
+    {
+             user: USER | VOTER | null,
+             voterId: string | null,
+             isAuthenticated: boolean (Required),
+             error: string
+    }
+
+
+
+# Voter (User)
+`URL:  /voter`
+
+
+## Endpoint
+    - GET: /voter
+    - POST: /voter
+    - PATCH: /voter/{voter_id}
+    - DELETE: /voter/{voter_id}
+
+
+## Fields
+
+        voterId: string | null
+        isAuthenticated: boolean
+        contestants_voted: {
+             president: string
+             vice_president: string
+             sec_general: string
+             sport_director: string
+             financial_secretary: string
+             financial_secretary_assistant: string
+             social_director: string
+             welfarer: string
+             welfarer_assistant: string
+        }
+
+
+## Example Response
+
+     voterId: 0x1Jay2024
+     isAuthenticated: true
+     contestants_voted: {
+            "president": "Adebayo Oluwaseun",
+            "vice_president": "Nkechi Okeke",
+            "sec_general": "",
+            "sport_director": "Abiola Ajayi",
+            "financial_secretary": "Aminu Suleiman",
+            "financial_secretary_assistant": "",
+            "social_director": "Funmi Adeyemi",
+            "welfarer": "Ibrahim Yusuf",
+            "welfarer_assistant": "",
+            "secretary_general": "Oluwatosin Balogun",
+            "treasurer": "Bashir Mohammed"
+     }
 
 
 # Contestants
@@ -29,11 +94,20 @@
 ## Endpoint
     - GET: /contestants
     - POST: /contestants
-    - PUT: /contestants/{contestant_id}
+    - PATCH: /contestants/{contestant_id}
     - DELETE: /contestants/{contestant_id}
 
-
 ## Fields
+
+      id: number    (Auto-Gen)
+      name: string  (Required)
+      image: string (Required)
+      position: string (Required)
+      tagline: string (optional)
+      votes?: number (optional)
+
+
+## Example Response
 		
 	[
   		{ 
