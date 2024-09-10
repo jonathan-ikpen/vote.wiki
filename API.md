@@ -1,8 +1,6 @@
-``
-  contestants
-  register
-  user
-``
+    contestants
+    register
+    user
 
 # Contestants
 	
