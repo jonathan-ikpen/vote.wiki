@@ -1,6 +1,7 @@
-    contestants
     register
-    user
+    login
+    voter
+    contestant
 
 # Register
 `URL:  /register`
