@@ -2,8 +2,16 @@
     register
     user
 
-# Register
-`URL:  /register`
+# Voters
+`URL:  /voters`
+
+## Endpoint
+    - GET: /voters
+    - POST: /voters
+    - PUT: /voters/{voter_id}
+    - DELETE: /voters/{voter_id}
+
+## Fields
 
      firstname: string
      lastname: string
