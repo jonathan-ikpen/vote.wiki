@@ -1,11 +1,11 @@
-```contestants
-register
-user```
+> > contestants
+> > register
+> > user
 
 # Contestants
 	
 ## Endpoint:
-`- GET: /contestants
+``- GET: /contestants
  - POST: /contestants
  - PUT: /contestants/{contestant_id}
  - DELETE: /contestants/{contestant_id}`
