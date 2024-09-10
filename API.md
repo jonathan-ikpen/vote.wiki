@@ -1,7 +1,7 @@
-    register
-    login
-    voter
-    contestant
+    [register](#register)
+    [login](#login)
+    [voter](#voter-user)
+    [contestant](#contestants)
 
 # Register
 `URL:  /register`
