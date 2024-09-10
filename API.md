@@ -221,6 +221,42 @@
 
 ***
 
+
+# Election
+`URL:  /election`
+	
+### Endpoint
+    - GET: /election
+    - POST: /election
+    - PATCH: /election
+
+### Fields
+
+      id: number    (Auto-Gen)
+      startTime: Time  (Required)
+      stopTime: Time (Required)
+      no_of_hours: number (Required)
+      contestants: CONTESTANTS[] (Required)
+      winners: {
+          president: string,
+          vice_president: string,
+          sec_general: string,
+          sport_director: string,
+          financial_secretary: string,
+          financial_secretary_assistant: string,
+          social_director: string,
+          welfarer: string,
+          welfarer_assistant: string,
+          secretary_general: string,
+          treasurer: string
+      }
+
+
+
+***
+
+      
+
 	
 # Positions	 
 
@@ -234,3 +270,5 @@
     "treasurer",
     "assistant_secretary_general",
     "public_relations_officer"
+
+
