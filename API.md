@@ -236,6 +236,7 @@
       startTime: Time  (Required)
       stopTime: Time (Required)
       no_of_hours: number (Required)
+      isEnded: boolean (Required)
       contestants: CONTESTANTS[] (Required)
       winners: {
           president: string,
