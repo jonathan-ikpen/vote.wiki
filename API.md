@@ -2,7 +2,21 @@
     register
     user
 
+# Register
+`URL:  /register`
+
+     firstname: string
+     lastname: string
+     matricnum: string
+     phone: number
+     dob: Date
+     gender: string
+     email: string
+     department: string
+
+
 # Contestants
+`URL:  /contestants`
 	
 ## Endpoint
     - GET: /contestants
@@ -105,8 +119,7 @@
        ];
 
 	
-## Positions
-	 
+## Positions	 
 
     "president",
     "vice_president",
