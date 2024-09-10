@@ -8,10 +8,10 @@
 # Register
 `URL:  /register`
 
-## Endpoint
+### Endpoint
     - POST: /register
 
-## Fields
+### Fields
 
      firstname: string  (Required)
      lastname: string  (Required)
@@ -23,17 +23,20 @@
      department: string (Required)
 
 
+***
+
+
 # Login
 `URL: /login`
 
-## Endpoint
+### Endpoint
     - POST: /login
 
-## Request Fields
+### Request Fields
    
     voterId: string (Required)
 
-## Example Response
+### Example Response
 
     {
              user: USER | VOTER | null,
@@ -44,18 +47,22 @@
 
 
 
+***
+
+
+
 # Voter (User)
 `URL:  /voter`
 
 
-## Endpoint
+### Endpoint
     - GET: /voter
     - POST: /voter
     - PATCH: /voter/{voter_id}
     - DELETE: /voter/{voter_id}
 
 
-## Fields
+### Fields
 
         voterId: string | null
         isAuthenticated: boolean
@@ -72,7 +79,7 @@
         }
 
 
-## Example Response
+### Example Response
 
      voterId: 0x1Jay2024
      isAuthenticated: true
@@ -91,16 +98,20 @@
      }
 
 
+***
+
+
+
 # Contestants
 `URL:  /contestants`
 	
-## Endpoint
+### Endpoint
     - GET: /contestants
     - POST: /contestants
     - PATCH: /contestants/{contestant_id}
     - DELETE: /contestants/{contestant_id}
 
-## Fields
+### Fields
 
       id: number    (Auto-Gen)
       name: string  (Required)
@@ -110,7 +121,7 @@
       votes?: number (optional)
 
 
-## Example Response
+### Example Response
 		
 	[
   		{ 
@@ -203,8 +214,11 @@
   		},
        ];
 
+
+***
+
 	
-## Positions	 
+# Positions	 
 
     "president",
     "vice_president",
