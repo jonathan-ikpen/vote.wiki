@@ -1,5 +1,7 @@
 > Frontend Url: https://ptivote.vercel.app
 
+### API Sections:
+
 * [register](#register)
 * [login](#login)
 * [voter](#voter-user)
